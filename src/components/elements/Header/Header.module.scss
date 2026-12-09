@@ -1,0 +1,18 @@
+@use "../../../styles/functions" as functions;
+
+.base {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 6rem;
+    border-bottom: 1px solid functions.color('neutral', 'stroke');
+}
+
+.content-wrapper {
+    width: 100%;
+}
+
+.logo {
+    height: 1.5rem;
+}

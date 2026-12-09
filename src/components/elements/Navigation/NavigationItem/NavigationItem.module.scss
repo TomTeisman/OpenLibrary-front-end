@@ -1,0 +1,30 @@
+@use "../../../../styles/functions" as functions;
+@use "../../../../styles/variables" as variables;
+
+.base {
+    cursor: pointer;
+    color: functions.color("neutral", "paragraph");
+    padding-block: 2rem;
+    border-bottom: 2px solid transparent;
+    text-decoration: none;
+
+    margin: 0;
+    font-family: #{variables.$ff-inter};;
+    font-size: #{variables.$fs-body};
+    font-weight: #{variables.$fw-regular};
+
+    &::after {
+        content: attr(data-text);
+        display: block;
+        font-weight: bold;
+        height: 0;
+        overflow: hidden;
+        visibility: hidden;
+    }
+}
+
+.active {
+    color: functions.color(accent, red);
+    font-weight: bold;
+    border-bottom: 2px solid functions.color(accent, red);
+}
