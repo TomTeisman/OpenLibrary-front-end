@@ -11,12 +11,17 @@
 }
 
 // font families
-.ff__inter { --font-family: #{variables.$ff-inter}; --font-weight: #{variables.$fw-regular}; }
-.ff__cormorant_garamond { --font-family: #{variables.$ff-cormorant-garamond}; --font-weight: #{variables.$fw-semi-bold}; }
+.ff__inter { --font-family: #{variables.$ff-inter}; }
+.ff__cormorant_garamond { --font-family: #{variables.$ff-cormorant-garamond}; }
 
 // font sizes
 .fsz__body { --font-size: #{variables.$fs-body}; }
 .fsz__small { --font-size: #{variables.$fs-small}; }
+
+// font weights
+.fw__regular { --font-weight: #{variables.$fw-regular}; }
+.fw__semi_bold { --font-weight: #{variables.$fw-semi-bold}; }
+.fw__bold { --font-weight: #{variables.$fw-bold}; }
 
 // font styles
 .fst__italic { --font-style: italic; }

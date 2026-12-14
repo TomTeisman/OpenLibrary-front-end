@@ -8,6 +8,7 @@
 }
 
 // font sizes
+.fs__display-xl { --font-size: #{variables.$fs-display-xl}; }
 .fs__display-large { --font-size: #{variables.$fs-display-large}; }
 .fs__display-medium { --font-size: #{variables.$fs-display-medium}; }
 .fs__display-small { --font-size: #{variables.$fs-display-small}; }

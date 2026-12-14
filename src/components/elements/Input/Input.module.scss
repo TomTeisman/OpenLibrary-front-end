@@ -1,0 +1,24 @@
+@use "../../../styles/variables" as variables;
+@use "../../../styles/functions" as functions;
+
+.base {
+    padding: .9rem;
+    font-family: #{variables.$ff-inter};
+    font-size: #{variables.$fs-body};
+    font-weight: #{variables.$fw-regular};
+    color: functions.color(neutral, paragraph);
+    background-color: functions.color(neutral, background-light);
+    border: 1px solid functions.color(neutral, stroke);
+    border-radius: .6rem;
+
+    &:focus {
+        outline: 2px solid functions.color(accent, red);
+    }
+}
+
+.label {
+    font-family: #{variables.$ff-inter};
+    font-size: #{variables.$fs-body};
+    font-weight: #{variables.$fw-regular};
+    color: functions.color(neutral, heading);
+}

@@ -1,12 +1,22 @@
 import { Route, Routes } from 'react-router-dom';
+import ProtectedRoute from '../components/auth/ProtectedRoute';
 import HomePage from '../components/pages/HomePage';
+import LoginPage from '../components/pages/LoginPage/LoginPage';
+import LibraryPage from '../components/pages/LibraryPage/LibraryPage';
+import WishlistPage from '../components/pages/WishlistPage/WishlistPage';
+import AccountPage from '../components/pages/AccountPage/AccountPage';
 
 function AppRoutes() {
     return (
         <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/wishlist" element={<HomePage />} />
-            <Route path="/account" element={<HomePage />} />
+            <Route path="/login" element={<LoginPage />} />
+            <Route path="/register" element={<HomePage />} />
+
+            <Route element={<ProtectedRoute />}>
+                <Route path="/" element={<LibraryPage />} />
+                <Route path="/wishlist" element={<WishlistPage />} />
+                <Route path="/account" element={<AccountPage />} />
+            </Route>
         </Routes>
     );
 }

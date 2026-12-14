@@ -4,9 +4,13 @@
 .base {
     cursor: pointer;
     color: functions.color("neutral", "paragraph");
-    padding-block: 2rem;
     border-bottom: 2px solid transparent;
     text-decoration: none;
+    height: 5.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 
     margin: 0;
     font-family: #{variables.$ff-inter};;
