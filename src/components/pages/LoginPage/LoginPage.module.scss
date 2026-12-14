@@ -19,7 +19,8 @@
     color: functions.color(neutral, heading);
 }
 
-.eyebrow {
+.eyebrow,
+.error {
     color: functions.color(accent, red);
 }
 
@@ -34,15 +35,32 @@
     width: 440px;
 }
 
-.error {
-    color: functions.color(accent, red);
-}
-
 .forgot_password {
     align-self: flex-end;
+    color: functions.color(accent, red);
+    font-family: #{variables.$ff-inter};
+    font-size: #{variables.$fs-small};
+    font-weight: #{variables.$fw-regular};
+    text-decoration: none;
+}
+
+.create_account {
     color: functions.color(accent, red);
     font-family: #{variables.$ff-inter};
     font-size: #{variables.$fs-body};
     font-weight: #{variables.$fw-regular};
     text-decoration: none;
+}
+
+.seperator {
+    margin: 0;
+    border: none;
+    border-top: 1px solid functions.color(neutral, stroke);
+    height: 1px;
+    width: 440px;
+}
+
+.quote {
+    color: functions.color(neutral, paragraph);
+    font-weight: #{variables.$fw-regular};
 }

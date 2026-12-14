@@ -8,6 +8,7 @@
     font-weight: var(--font-weight);
     font-style: var(--font-style);
     text-transform: var(--text-transform);
+    line-height: calc(var(--font-size) * 1.5);
 }
 
 // font families
