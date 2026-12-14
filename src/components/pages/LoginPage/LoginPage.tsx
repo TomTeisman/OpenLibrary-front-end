@@ -24,21 +24,18 @@ function LoginPage() {
     async function handleSubmit(event: any) {
         event.preventDefault();
 
-        try {
-            const response = await fetch('http://127.0.0.1:8080/api/auth/login', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(inputs)
-            });
+        const response = await fetch('http://127.0.0.1:8080/api/auth/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(inputs)
+        });
 
-            if (response.status !== 200) {
-                setError('Invalid email or password');
-            }
-
-            const data: { token: string } = await response.json();
-            await login(data.token);
-        } catch {
+        if (response.status !== 200) {
+            setError('Invalid email or password');
         }
+
+        const data: { token: string } = await response.json();
+        await login(data.token);        
     }
 
     if (loading) return "loading...";
@@ -56,11 +53,17 @@ function LoginPage() {
             </Section>
 
             <form className={styles.form} onSubmit={handleSubmit}>
-                <Input label="Email address" type="email" name="email" id="email" autoComplete="on" onChange={handleChange} />
-                <Input label="Password" type="password" name="password" id="password" onChange={handleChange} />
+                <Input label="Email address" type="email" name="email" id="email" autoComplete="on" placeholder="you@example.com" onChange={handleChange} />
+                <Input label="Password" type="password" name="password" id="password" placeholder="Enter your password" onChange={handleChange} />
                 <NavLink className={styles.forgot_password} to={"/login"}>Forgot password?</NavLink>
                 <Button type="submit">Log in</Button>
             </form>
+
+            <Text className={styles.introduction} size={"body"}>New to bookbase? <NavLink className={styles.create_account} to={"/register"}>Create an account</NavLink></Text>
+
+            <hr className={styles.seperator} />
+
+            <Heading className={styles.quote} as={"h3"} size={"display-small"} fontFamily={"Cormorant Garamond"}>A quite place for your reading life.</Heading>
         </PageLayout>
     )
 }

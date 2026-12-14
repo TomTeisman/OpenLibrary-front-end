@@ -1,0 +1,58 @@
+@use "../../../styles/functions" as functions;
+@use "../../../styles/variables" as variables;
+
+.base {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.welcome_section {
+    display: flex;
+    flex-direction: column;
+    width: 440px;
+    gap: 10px;
+}
+
+.eyebrow,
+.error {
+    color: functions.color(accent, red);
+}
+
+.page_title {
+    color: functions.color(neutral, heading);
+}
+
+.introduction,
+.input_note,
+.quote {
+    color: functions.color(neutral, paragraph);
+}
+
+.quote {
+    font-weight: #{variables.$fw-regular};
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 440px;
+}
+
+.login {
+    color: functions.color(accent, red);
+    font-family: #{variables.$ff-inter};
+    font-size: #{variables.$fs-body};
+    font-weight: #{variables.$fw-regular};
+    text-decoration: none;
+}
+
+.seperator {
+    margin: 0;
+    border: none;
+    border-top: 1px solid functions.color(neutral, stroke);
+    height: 1px;
+    width: 440px;
+}
