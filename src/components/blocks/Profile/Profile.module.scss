@@ -1,7 +1,24 @@
+@use "../../../styles/functions" as functions;
+
 .base {
+    cursor: pointer;
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+    color: functions.color(neutral, paragraph);
+}
+
+.full_name,
+.icon {
+    user-select: none;
+}
+
+.icon {
+    height: 2.375rem;
+    width: 2.375rem;
+    border-radius: 50%;
+    color: functions.color(neutral, background);
+    background-color: functions.color(neutral, heading);
 }

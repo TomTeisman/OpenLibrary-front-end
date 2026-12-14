@@ -4,6 +4,7 @@ $colors: (
         white: #ffffff,
         background: #f4efe5,
         background-light: #fbf8f1,
+        background-dark: #a29a8939,
         stroke: #d9d0c2,
         paragraph: #6f6a61,
         heading: #292722
@@ -26,10 +27,12 @@ $ff-inter: 'Inter';
 $ff-cormorant-garamond: 'Cormorant Garamond';
 
 // font weights
-$fw-semi-bold: 600;
 $fw-regular: 400;
+$fw-semi-bold: 600;
+$fw-bold: 700;
 
 // font sizes
+$fs-display-xl: 3rem;
 $fs-display-large: 2rem;
 $fs-display-medium: 1.6rem;
 $fs-display-small: 1.2rem;

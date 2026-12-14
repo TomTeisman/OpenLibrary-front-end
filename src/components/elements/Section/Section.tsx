@@ -1,12 +1,13 @@
 import type { ReactElement } from 'react';
 
 type SectionProps = {
-    children: ReactElement[];
+    className?: string;
+    children: ReactElement | ReactElement[];
 }
 
-function Section({children}: SectionProps) {
+function Section({className, children}: SectionProps) {
     return (
-        <section>
+        <section className={className}>
             {children}
         </section>
     );
